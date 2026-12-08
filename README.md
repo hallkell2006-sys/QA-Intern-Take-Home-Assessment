@@ -1,4 +1,4 @@
-# QA Intern – Take-Home Assessment
+# QA Intern - Take-Home Assessment
 
 ## 1. Requirement Understanding
 
@@ -7,7 +7,7 @@
 Berdasarkan requirement dalam assessment packet, alur reservasi workshop adalah sebagai berikut:
 
 1. Peserta memasukkan participant code dan jumlah kursi yang ingin dipesan.
-2. Sistem memvalidasi participant code: wajib diisi, menghapus spasi di awal dan akhir, mengubah huruf menjadi uppercase, serta memastikan formatnya satu huruf A–Z diikuti tiga angka.
+2. Sistem memvalidasi participant code: wajib diisi, menghapus spasi di awal dan akhir, mengubah huruf menjadi uppercase, serta memastikan formatnya satu huruf A-Z diikuti tiga angka.
 3. Sistem memvalidasi quantity sebagai bilangan bulat antara 1–5 dan memastikan jumlah kursi yang diminta tidak melebihi sisa kursi workshop.
 4. Sistem memeriksa apakah participant code yang sudah dinormalisasi telah memiliki reservasi aktif pada workshop yang sama.
 5. Jika semua validasi berhasil, sistem membuat satu reservasi aktif dengan ID unik, menyimpan data reservasi, mengurangi sisa kursi, dan menampilkan konfirmasi berisi reservation ID serta quantity. Jika validasi gagal, sistem menampilkan pesan kesalahan tanpa membuat reservasi atau mengurangi sisa kursi.
@@ -226,7 +226,7 @@ Setelah seluruh hasil pengujian dievaluasi, QA dapat memberikan rekomendasi penu
 
 Empat pernyataan AI berikut dievaluasi berdasarkan requirement, observasi, dan aturan dalam assessment packet.
 
-### AI-1 – Pengujian Quantity dan Negative Testing
+### AI-1 - Pengujian Quantity dan Negative Testing
 
 **Pernyataan AI:** "Jika quantity 1 dan quantity 5 sudah diuji, seluruh validasi quantity, kapasitas, dan duplicate registration sudah tercakup. Negative test case tidak diperlukan."
 
@@ -238,7 +238,7 @@ Empat pernyataan AI berikut dievaluasi berdasarkan requirement, observasi, dan a
 
 **Koreksi:** Pengujian batas minimum dan maksimum yang valid harus dilengkapi dengan negative testing untuk memastikan input yang tidak valid, kapasitas kursi yang tidak mencukupi, dan reservasi duplikat dapat ditolak oleh sistem.
 
-### AI-2 – Severity dan Priority
+### AI-2 - Severity dan Priority
 
 **Pernyataan AI:** "O01 pasti memiliki Severity S1 dan Priority P0 karena sistem menampilkan pesan error. Severity menentukan Priority."
 
@@ -252,7 +252,7 @@ Priority juga harus dinilai secara terpisah berdasarkan urgensi bisnis dan konte
 
 **Koreksi:** Severity dan Priority merupakan dua penilaian yang berbeda. BUG-001 direkomendasikan memiliki Severity S2 – Major dan Priority P1 – sebelum planned release.
 
-### AI-3 – Penutupan Bug Setelah Usulan Patch
+### AI-3 - Penutupan Bug Setelah Usulan Patch
 
 **Pernyataan AI:** "Karena CH01 sudah mengusulkan patch untuk kedua bug, QA dapat langsung menutup BUG-001 dan BUG-002 tanpa melakukan retest atau regression testing."
 
@@ -264,7 +264,7 @@ Priority juga harus dinilai secara terpisah berdasarkan urgensi bisnis dan konte
 
 **Koreksi:** BUG-001 dan BUG-002 belum dapat ditutup hanya berdasarkan usulan patch. QA harus melakukan retest dan regression testing terlebih dahulu, kemudian mengevaluasi hasilnya sebelum merekomendasikan penutupan bug.
 
-### AI-4 – Prediksi AI sebagai Hasil Pengujian
+### AI-4 - Prediksi AI sebagai Hasil Pengujian
 
 **Pernyataan AI:** "AI memprediksi seluruh test case akan berhasil, sehingga QA boleh langsung memberikan status Pass tanpa menjalankan pengujian."
 
